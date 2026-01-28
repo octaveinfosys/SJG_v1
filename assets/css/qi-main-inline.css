@@ -1,0 +1,331 @@
+
+        #qodef-page-outer, .error404 #qodef-page-outer {
+            margin-top: -70px;
+        }
+        @media only screen and (max-width: 1024px) {
+            #qodef-page-outer, .error404 #qodef-page-outer {
+                margin-top: -70px;
+            }
+        }
+        input[type="text"], input[type="email"], input[type="url"], input[type="password"], input[type="number"], input[type="tel"], input[type="search"], input[type="date"], textarea, select, body .select2-container--default .select2-selection--single, body .select2-container--default .select2-selection--multiple, .widget[class*="_search"] button.qodef-search-form-button, .wp-block-search .wp-block-search__input, .wp-block-search.wp-block-search__button-inside .wp-block-search__inside-wrapper, .widget.widget_block .wp-block-woocommerce-product-search input {
+            border-color: #636363;
+        }
+        .qodef-blog.qodef--single .qodef-blog-item .qodef-e-content, #qodef-author-info, #qodef-page-comments-list, #qodef-page-comments-list .qodef-comment-item, #qodef-related-posts {
+            border-color: #636363;
+        }
+        table tr, table td, table th, #qodef-woo-page.qodef--cart .cart_totals .shop_table .order-total, #qodef-woo-page.qodef--cart .cross-sells .shop_table .order-total, #qodef-woo-page.qodef--cart .cart_totals>h2, #qodef-woo-page.qodef--cart .cross-sells>h2, #qodef-woo-page.qodef--checkout #order_review table tr td:first-child, #qodef-woo-page.qodef--checkout #order_review table tr th:first-child, #qodef-woo-page.qodef--checkout #order_review table, #qodef-woo-page.qodef--checkout .wc_payment_methods li, .woocommerce-error, .woocommerce-info, .woocommerce-message, #qodef-woo-page.qodef--single .woocommerce-tabs {
+            border-color: #636363;
+        }
+        .widget.woocommerce.widget_price_filter .price_slider_wrapper .ui-widget-content .ui-slider-range, .widget.woocommerce.widget_price_filter .price_slider_wrapper .ui-widget-content .ui-slider-handle, #qodef-woo-page.qodef--single .woocommerce-tabs .wc-tabs:before {
+            background-color: #636363;
+        }
+        .widget[class*="_search"] button, .widget .wp-block-search button, .qodef-search .qodef-search-form .qodef-search-form-button {
+            color: #636363;
+        }
+        #qodef-page-footer-top-area {
+            background-color: #e6e5e1;
+        }
+        #qodef-page-footer-top-area-inner {
+            padding-top: 55px;
+            padding-bottom: 19px;
+            padding-left: 5.2%!important;
+            padding-right: 5.2%!important;
+            border-top-color: #000000;
+            border-top-width: 1px;
+            border-top-style: solid;
+        }
+        body {
+            background-color: #e6e5e1;
+        }
+        #qodef-page-inner {
+            padding: 0px 0px 0px 0px;
+        }
+        @media only screen and (max-width: 1024px) {
+            #qodef-page-inner {
+                padding: 0px 0px 0px 0px;
+            }
+        }
+        #qodef-page-header .qodef-header-logo-link {
+            height: 60px;
+        }
+        #qodef-page-mobile-header .qodef-mobile-header-logo-link {
+            height: 34px;
+        }
+        #qodef-page-header .widget.woocommerce.widget_shopping_cart .widgettitle {
+            color: #1b1b1b;
+            font-family: "Arimo";
+            font-size: 16px;
+            line-height: 30px;
+            font-weight: 500;
+        }
+        .qodef-header-navigation> ul > li > a, #qodef-page-header .widget_qode_essential_addons_icon_svg .qodef-m-text {
+            color: #1b1b1b;
+            font-family: "Arimo";
+            font-size: 16px;
+            line-height: 30px;
+            font-weight: 500;
+        }
+        .qodef-header-navigation> ul > li > a:hover, .qodef-header-navigation> ul > li > a:focus {
+            text-decoration: none;
+        }
+        .qodef-header-navigation> ul > li.current-menu-ancestor > a, .qodef-header-navigation> ul > li.current-menu-item > a {
+            text-decoration: none;
+        }
+        .qodef-portfolio-list .qodef-e-info-category {
+            color: #000000;
+        }
+        .qodef-portfolio-list .qodef-e-info-category a, .qodef-e-content-follow .qodef-e-content .qodef-e-category-holder .qodef-e-info-category {
+            color: #000000;
+            font-family: "Arimo";
+            font-size: 14px;
+            line-height: 22px;
+            text-transform: uppercase;
+        }
+        .qodef-portfolio-single .qodef-portfolio-info .qodef-style--meta, .qodef-portfolio-single.qodef-info-text-position--adjacent .qodef-portfolio-info .qodef-style--meta, .qodef-portfolio-project-info .qodef-e-label {
+            color: #000000;
+        }
+        #qodef-side-area {
+            background: #e6e5e1;
+        }
+        .qodef-side-area-opener .qodef-m-icon {
+            width: 51px;
+        }
+        #qodef-side-area-close .qodef-m-icon {
+            width: 37px;
+        }
+        .qodef-page-title .qodef-m-content, .qodef-page-title .qodef-m-content.qodef-content-full-width {
+            padding-top: 70px;
+        }
+        @media only screen and (max-width: 1024px) {
+            .qodef-page-title .qodef-m-content, .qodef-page-title .qodef-m-content.qodef-content-full-width {
+                padding-top: 70px;
+            }
+        }
+        body {
+            color: #000000;
+            font-family: "Almarai";
+            font-size: 22px;
+            line-height: 32px;
+            font-weight: 400;
+        }
+        .mfp-bottom-bar .mfp-counter, .mfp-bottom-bar .mfp-title {
+            font-family: "Almarai";
+            font-size: 22px;
+            line-height: 32px;
+            font-weight: 400;
+        }
+        h1, .qodef-h1 {
+            color: #000000;
+            font-family: "Almarai";
+            font-size: 95px;
+            line-height: 95px;
+            font-weight: 400;
+            text-transform: uppercase;
+        }
+        h2, .qodef-h2 {
+            color: #000000;
+            font-family: "Almarai";
+            font-size: 77px;
+            line-height: 77px;
+            font-weight: 400;
+            text-transform: uppercase;
+        }
+        #qodef-woo-page.qodef--checkout #customer_details h3, #qodef-woo-page.qodef--checkout #order_review_heading {
+            color: #000000;
+            font-family: "Almarai";
+            font-size: 77px;
+            line-height: 77px;
+            font-weight: 400;
+            text-transform: uppercase;
+        }
+        h3, .qodef-h3 {
+            color: #000000;
+            font-family: "Almarai";
+            font-size: 52px;
+            line-height: 52px;
+            text-transform: uppercase;
+        }
+        #qodef-woo-page.qodef--single .woocommerce-Reviews .woocommerce-Reviews-title, #qodef-woo-page.qodef--single #review_form .comment-reply-title, #qodef-woo-page.qodef--cart .cart_totals > h2, #qodef-woo-page.qodef--cart .cross-sells > h2, .woocommerce-page div.woocommerce > .cart-empty, body[class*="theme-qi"] #qodef-related-posts .qodef-m-title {
+            color: #000000;
+            font-family: "Almarai";
+            font-size: 52px;
+            line-height: 52px;
+            text-transform: uppercase;
+        }
+        h4, .qodef-h4 {
+            color: #000000;
+            font-family: "Almarai";
+            font-size: 37px;
+            line-height: 45px;
+            font-weight: 400;
+            text-transform: uppercase;
+        }
+        h5, .qodef-h5 {
+            color: #000000;
+            font-family: "Arimo";
+            font-size: 19px;
+            line-height: 27px;
+            font-weight: 500;
+            text-transform: uppercase;
+        }
+        .woocommerce-page div.woocommerce .shop_table th, #qodef-woo-page.qodef--cart .shop_table td.product-name a {
+            color: #000000;
+            font-family: "Arimo";
+            font-size: 19px;
+            line-height: 27px;
+            font-weight: 500;
+            text-transform: uppercase;
+        }
+        #qodef-woo-page.qodef--single .woocommerce-tabs .wc-tabs li a {
+            font-family: "Arimo";
+            font-size: 19px;
+            line-height: 27px;
+            font-weight: 500;
+            text-transform: uppercase;
+        }
+        h6, .qodef-h6 {
+            color: #000000;
+            font-family: "Arimo";
+            font-size: 14px;
+            line-height: 22px;
+            font-weight: 500;
+            text-transform: uppercase;
+        }
+        #qodef-page-sidebar .widget.widget_recent_entries ul li a, #qodef-page-sidebar .wp-block-latest-posts li a, #qodef-page-wrapper .widget.woocommerce a .product-title, #qodef-woo-page.qodef--single .shop_attributes th, #qodef-woo-page.qodef--single .woocommerce-Reviews .woocommerce-review__author {
+            color: #000000;
+            font-family: "Arimo";
+            font-size: 14px;
+            line-height: 22px;
+            font-weight: 500;
+            text-transform: uppercase;
+        }
+        a:hover, p a:hover, a:focus, p a:focus, .woocommerce-account .woocommerce-MyAccount-navigation ul li.is-active a, #qodef-woo-page.qodef--single .woocommerce-product-rating .woocommerce-review-link:hover, .qodef-page-title .qodef-breadcrumbs a:hover, #qodef-page-comments-list .qodef-comment-item .qodef-e-links a:hover {
+            text-decoration: none;
+            outline: none;
+        }
+        .qodef-blog.qodef--single.qodef-m .qodef-blog-item .qodef-e-content,
+        .qodef-blog.qodef--single .qodef-blog-item .qodef-e-info.qodef-info--top,
+        .qodef-blog.qodef--single .qodef-blog-item.format-quote .qodef-e-quote,
+        .qodef-blog.qodef--single .qodef-blog-item.format-link .qodef-e-link {
+            text-align: left;
+            justify-content: left;
+        }
+        #qodef-page-footer-top-area-inner {
+            border-top-color: transparent !important;
+        }
+        #qodef-page-footer-top-area-inner.qodef-footer-absolute-border:after {
+            border-top-color: #000000;
+            border-top-width: 1px;
+            top: -1px;
+            border-top-style: solid;
+            left: 5.2%!important;
+            width: calc(100% - 5.2% - 5.2%) !important;
+        }
+        .qodef-fullscreen-menu > ul > li > a .qodef-menu-item-text {
+            padding: 0 0 0 7px;
+        }
+        .qodef-fullscreen-menu ul li ul li > a .qodef-menu-item-text {
+            padding: 0 0 0 7px;
+        }
+        .qodef-mobile-header-navigation .qodef-menu-item-text {
+            padding: 0 0 0 7px;
+        }
+        .qodef-header-navigation> ul > li > a .qodef-menu-item-text {
+            padding: 0 0 0 7px;
+        }
+        .qodef-header-navigation > ul > li.qodef-menu-item--narrow ul li a .qodef-menu-item-text {
+            padding: 0 0 0 7px;
+        }
+        #qodef-single-portfolio-navigation .qodef-m-nav {
+            font-family: "Arimo";
+            font-size: 37px;
+            font-weight: 500;
+            text-transform: uppercase;
+        }
+        #qodef-single-portfolio-navigation .qodef-m-holder {
+            padding: 46px 0px 46px 0px;
+            border-top-color: #000000;
+            border-top-width: 1px;
+            border-top-style: solid;
+        }
+        @media only screen and (max-width: 1024px) {
+            #qodef-single-portfolio-navigation .qodef-m-holder {
+                padding: 46px 0px 46px 0px;
+            }
+        }
+        .qodef-header--standard #qodef-page-header {
+            height: 70px;
+            background-color: #e6e5e1;
+        }
+        .qodef-header--standard #qodef-page-header-inner {
+            padding-left: 25px;
+            padding-right: 25px;
+            border-bottom-color: #636363;
+            border-bottom-width: 1px;
+            border-bottom-style: solid;
+        }
+        .qodef-mobile-header--standard .qodef-mobile-header-navigation {
+            background-color: #e6e5e1;
+        }
+        .qodef-mobile-header--standard #qodef-page-mobile-header {
+            background-color: #e6e5e1;
+        }
+        .qodef-mobile-header--standard #qodef-page-mobile-header-inner {
+            padding-left: 5.2%;
+            padding-right: 5.2%;
+        }
+        .qodef-mobile-header--standard .qodef-mobile-header-navigation > ul:not(.qodef-content-grid) {
+            padding-left: 5.2%;
+            padding-right: 5.2%;
+        }
+        .qodef-mobile-header--standard #qodef-page-mobile-header-inner {
+            border-bottom-color: #000000;
+            border-bottom-width: 1px;
+            border-bottom-style: solid;
+        }
+        .qodef-mobile-header--standard .qodef-mobile-header-navigation {
+            border-bottom-color: #000000;
+            border-bottom-width: 1px;
+            border-bottom-style: solid;
+        }
+        .qodef-mobile-header-navigation> ul > li > a {
+            color: #000000;
+            font-family: "Arimo";
+            font-size: 16px;
+            line-height: 30px;
+        }
+        .qodef-mobile-header-navigation> ul > li > .qodef-mobile-menu-item-icon {
+            color: #000000;
+        }
+        .qodef-mobile-header-navigation> ul > li > a:hover, .qodef-mobile-header-navigation> ul > li > a:focus {
+            text-decoration: none;
+        }
+        .qodef-mobile-header-navigation> ul > li.current-menu-ancestor > a, .qodef-mobile-header-navigation> ul > li.current-menu-item > a {
+            text-decoration: none;
+        }
+        @media only screen and (max-width: 680px){
+            h1, .qodef-h1 {
+                font-size: 55px;
+                line-height: 55px;
+            }
+            h2, .qodef-h2 {
+                font-size: 47px;
+                line-height: 47px;
+            }
+            #qodef-woo-page.qodef--checkout #customer_details h3, #qodef-woo-page.qodef--checkout #order_review_heading {
+                font-size: 47px;
+                line-height: 47px;
+            }
+            h3, .qodef-h3 {
+                font-size: 40px;
+                line-height: 40px;
+            }
+            #qodef-woo-page.qodef--single .woocommerce-Reviews .woocommerce-Reviews-title, #qodef-woo-page.qodef--single #review_form .comment-reply-title, #qodef-woo-page.qodef--cart .cart_totals > h2, #qodef-woo-page.qodef--cart .cross-sells > h2, .woocommerce-page div.woocommerce > .cart-empty, body[class*="theme-qi"] #qodef-related-posts .qodef-m-title {
+                font-size: 40px;
+                line-height: 40px;
+            }
+            h4, .qodef-h4 {
+                font-size: 35px;
+                line-height: 37px;
+            }
+        }
